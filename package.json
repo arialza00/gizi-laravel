@@ -1,0 +1,35 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.1.13",
+        "autoprefixer": "^10.4.21",
+        "axios": "^1.11.0",
+        "concurrently": "^9.0.1",
+        "flowbite": "^3.1.2",
+        "laravel-vite-plugin": "^2.0.0",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.13",
+        "vite": "^7.0.4"
+    },
+    "dependencies": {
+        "@popperjs/core": "^2.11.8",
+        "alpinejs": "^3.15.0",
+        "bootstrap": "^5.3.8",
+        "chart.js": "^4.5.0",
+        "datatables.net": "^2.3.4",
+        "datatables.net-bs5": "^2.3.3",
+        "datatables.net-dt": "^2.3.4",
+        "datatables.net-responsive-bs5": "^3.0.6",
+        "jquery": "^3.7.1",
+        "perfect-scrollbar": "^1.5.6",
+        "pg": "^8.16.3",
+        "vue": "^3.5.18",
+        "vue-router": "^4.5.1"
+    }
+}
